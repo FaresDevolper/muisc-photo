@@ -1,0 +1,3 @@
+discord.py>=2.6.0
+yt-dlp
+Pillow>=10.1
